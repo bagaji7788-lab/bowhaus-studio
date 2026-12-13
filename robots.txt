@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Disallow:
+
+# AI·검색 크롤러 허용 (별도 제한 없음)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://bagaji7788-lab.github.io/bowhaus-studio/sitemap.xml
